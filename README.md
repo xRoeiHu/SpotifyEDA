@@ -20,9 +20,6 @@ Data overview -> quality checks (missing values, duplicates, impossible values) 
 3. **Repeated playlist rows inflate popularity** by 3.1 points (42.5 vs 39.3) compared with counting each song once.
 4. **Robustness check:** "pop is most popular" is fragile (it disappears among songs released from 2015 on); "EDM is least popular" holds in every test.
 
-![Distributions](figures/distribution.png)
-![Correlations](figures/correlation.png)
-
 ## How to Run
 1. Open https://colab.research.google.com, choose *File -> Upload notebook* and select `analysis.ipynb` (or open it from GitHub).
 2. Run *Runtime -> Run all*. The notebook downloads the data directly from the URL above, so no upload is needed. No extra installation is required.
